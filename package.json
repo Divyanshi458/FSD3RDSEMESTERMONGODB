@@ -1,0 +1,26 @@
+{
+  "name": "employee-management_system",
+  "version": "1.0.0",
+  "description": "EMS",
+  "repository": {
+    "type": "git",
+    "url": "(index.js)server.js"
+  },
+  "license": "ISC",
+  "author": "divyanshi",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
